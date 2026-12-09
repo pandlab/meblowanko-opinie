@@ -10,6 +10,9 @@
 
 ## Ocena w czasie
 
+
 | Data | Ocena | Liczba opinii | Liczba klientów | Informacje z profilu | Zrzut ekranu |
 | --- | --- | --- | --- | --- | --- |
-| **2026-11-23** | **5.0** | 6 opinii | 2 klientów | 1 rok doświadczenia • Firma • 1 miesiąc na Fixly | <a href="/fixly/2026-11-23.png"><img src="/fixly/2026-11-23.png" alt="Fixly profil 6a9npa0e 2026-11-23" width="300"></a> |
+| **2026-11-23** | **5.0**⚠️ | 6 opinii | 2 klientów | 1 rok doświadczenia ⚠️ (-5 lat)<br>Firma<br>1 miesiąc na Fixly | <a href="/fixly/2026-11-23.png"><img src="/fixly/2026-11-23.png" alt="Fixly profil 6a9npa0e 2026-11-23" width="300"></a> |
+
+*(dla **2026-11-23**: zmiany w nawiasach względem ostatniego stanu poprzedniego profilu `so7qmueg`)*
