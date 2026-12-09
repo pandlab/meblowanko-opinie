@@ -30,9 +30,7 @@ Realizacja:
 # Spis treści
 - [Ostatnie pobrane komentarze ze zdjęciami (stan na 20 listopada 2026)](#ostatnie-pobrane-komentarze-ze-zdjęciami-stan-na-20-listopada-2026)
 - [Przedmiot zamówienia](#przedmiot-zamówienia)
-- [Reklamacja A04032026 z dnia 16.04.2026](#reklamacja-a04032026-z-dnia-16042026)
-- [Reklamacja A04032026 z dnia 06.05.2026](#reklamacja-a04032026-z-dnia-06052026r)
-  - [Niektóre wskazane wady](#dodatkowo-stwierdzono-liczne-wady-wykonania-oraz-uszkodzenia-po-pierwszym-dniu-montarzu)
+- [Reklamacje](./reklamacje.md)
 - [Jakość pakowanie przesyłek](#jako%C5%9B%C4%87-pakowania-przesy%C5%82ek)
 - [Prokuratura](#prokuratura)
 - [KRS](#krs-itp)
@@ -54,7 +52,9 @@ Całość - [MEBLOWANKO – Warunki Realizacji Zamówienia.pdf](./pdf/MEBLOWANKO
 
 [Zdjęcia](https://github.com/pandlab/meblowanko-opinie/tree/main/photo)
 
-{% include reklamacja.md %}
+# Reklamacje
+
+➡️ [Reklamacje](./reklamacje.md)
 
 # Jakość pakowania przesyłek:
 
