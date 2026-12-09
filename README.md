@@ -14,12 +14,12 @@ Realizacja:
 | Allegro:                         |                | [użytkownik meblowanko_pl](https://allegro.pl/uzytkownik/meblowanko_pl/oceny)                                                  |
 |                                  | Nr telefonu:   | +48 608 887 694                                                                                                                |
 |                                  | Adres e-mail:  | ltq1valnd9@allegromail.pl                                                                                                      |
-| Fixly (aktywne od 2026.11):      | dateRegistered | 2026-11-17T06:51:30.000Z                                                                                                       |
+| [Fixly (aktywne od 2026.11):](./fixly/profil-6a9npa0e.md) | dateRegistered | 2026-11-17T06:51:30.000Z                                                                                                       |
 |                                  | profil         | [https://fixly.pl/profil/6a9npa0e](https://fixly.pl/profil/6a9npa0e)                                                           |
 |                                  | Nr telefonu:   | +48 888 992 340                                                                                                                |
 |                                  | Adres e-mail:  | biuro@meblowanko.pl                                                                                                            |
 |                                  |                | [https://fixly.pl/profil/6a9npa0e/dodaj-opinie](https://fixly.pl/profil/6a9npa0e/dodaj-opinie)                                 |
-| Fixly (nieaktywne od 2026.11):   | dateRegistered | 2023-12-03T13:02:59.000Z                                                                                                       |
+| [Fixly (nieaktywne od 2026.11):](./fixly/profil-so7qmueg.md) | dateRegistered | 2023-12-03T13:02:59.000Z                                                                                                       |
 |                                  | profil         | https://fixly.pl/profil/so7qmueg                                                                                               |
 |                                  | Nr telefonu:   | +48 885 574 340                                                                                                                |
 |                                  | Adres e-mail:  | kontakt@meblowanko.pl                                                                                                          |
