@@ -1,5 +1,3 @@
-⬅️ [Strona główna](../README.md)
-
 {% include_relative _profil-6a9npa0e.md %}
 
 ---

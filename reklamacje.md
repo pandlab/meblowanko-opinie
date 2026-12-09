@@ -1,6 +1,4 @@
 
-⬅️ [Strona główna](./README.md)
-
 # Reklamacje
 
 ## Zamówienie A04032026
