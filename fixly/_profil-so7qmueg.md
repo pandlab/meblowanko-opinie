@@ -1,5 +1,3 @@
-# Fixly — profil `so7qmueg` (nieaktywne od 2026.11)
-
 | Pole | Wartość |
 | --- | --- |
 | dateRegistered | 2023-12-03T13:02:59.000Z |
@@ -10,7 +8,7 @@
 | profil | https://fixly.pl/profil/meblowanko |
 | lastActivity | 2026-11-16T20:42:06.000Z |
 
-## Ocena w czasie
+### Ocena w czasie
 
 | Data | Ocena | Liczba opinii | Liczba klientów | Informacje z profilu | Zrzut ekranu |
 | --- | --- | --- | --- | --- | --- |

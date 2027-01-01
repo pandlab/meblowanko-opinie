@@ -1,12 +1,24 @@
-
 theme: jekyll-theme-primer # https://github.com/pages-themes/primer
 lang: pl
 title: "meblowanko-opinie.pl"
 description: "Sprawdź opinie o Meblowanko Sp. z o.o. z Chrząstowic. Rzeczywiste zdjęcia z montażu, komentarze z Fixly, opis reklamacji oraz KRS."
+url: "https://www.meblowanko-opinie.pl"
+baseurl: ""
+
 plugins:
   - jekyll-sitemap
-url: "https://meblowanko-opinie.pl"
-baseurl: "/"
+  - jekyll-seo-tag
+  - jekyll-redirect-from
+
+defaults:
+  - scope:
+      path: "google757ff4c510919a08.html"
+    values:
+      sitemap: false
+
+exclude:
+  - .idea
+  - "*.patch"
 
 # url: "https://pandlab.github.io"
 # baseurl: "/meblowanko-opinie/"

@@ -1,5 +1,3 @@
-# Fixly — profil `6a9npa0e` (aktywne od 2026.11)
-
 | Pole | Wartość |
 | --- | --- |
 | dateRegistered | 2026-11-17T06:51:30.000Z |
@@ -8,8 +6,7 @@
 | Adres e-mail: | biuro@meblowanko.pl |
 | dodaj opinię | [https://fixly.pl/profil/6a9npa0e/dodaj-opinie](https://fixly.pl/profil/6a9npa0e/dodaj-opinie) |
 
-## Ocena w czasie
-
+### Ocena w czasie
 
 | Data | Ocena | Liczba opinii | Liczba klientów | Informacje z profilu | Zrzut ekranu |
 | --- | --- | --- | --- | --- | --- |

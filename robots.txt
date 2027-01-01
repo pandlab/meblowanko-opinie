@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.meblowanko-opinie.pl/sitemap.xml
